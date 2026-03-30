@@ -3,32 +3,32 @@
 About Me
 I sit in the Goldilocks Zone in the intersection of materials science and computation where most engineers don't go.
 🔬 Background in metallurgy & quality engineering (2 years industry at JSW Steel)
-🐍 Building fluency in Python for materials — NumPy, Pandas, scikit-learn, PyTorch
-⚛️ Learning atomistic simulations — LAMMPS, DFT, CALPHAD
-🤖 Applying ML to materials problems — microstructure classification, property prediction
+🐍 Building fluency in Python for materials - NumPy, Pandas, scikit-learn, PyTorch
+⚛️ Learning atomistic simulations - LAMMPS, DFT, CALPHAD
+🤖 Applying ML to materials problems - microstructure classification, property prediction
 🎯 Target: Computational Materials Engineer by 2027
 
 🛠️ Skill Stack
-TIER 1 — BUILDING NOW
+TIER 1 - BUILDING NOW
 | Python (NumPy · Pandas · Matplotlib · SciPy)
 | Jupyter Notebooks
 | Git / GitHub
 | Basic Linux & HPC (NC State Henry2 cluster)
 
-TIER 2 — IN PROGRESS
+TIER 2 - IN PROGRESS
 | ML fundamentals (scikit-learn)
 | Materials Informatics (MSE 723 @ NC State)
 | LAMMPS (Molecular Dynamics)
 | Thermo-Calc / CALPHAD
 
-TIER 3 — NEXT
+TIER 3 - NEXT
 | PyTorch for materials property prediction
 | DFT / VASP
 | SEM/TEM + AI image analysis pipelines
 
 
 🔭 Projects
-Building in public — projects added as I complete them
+Building in public - projects added as I complete them
 ProjectStackStatusStress-strain curve analysisPython · NumPy · Matplotlib
 🔨 In progressPhase diagram plotting (binary system)Python · SciPy
 🔨 In progressML classifier on microstructure imagesscikit-learn · OpenCV📅 Planned
