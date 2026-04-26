@@ -46,11 +46,12 @@ B.Tech Metallurgical Engineering [Andhra University]
 
 🏭 Industry Experience
 Quality Engineer - JSW Steel (2 years)
-Routine quality control → automated defect pattern analysis using Python
+Now applying that manufacturing context to computational and data-driven materials work.
 Background in dislocation theory, failure analysis, microstructure evaluation
 
 📫 Let's Connect
 I'm actively looking for summer 2026 internships in computational materials, semiconductor process engineering, or materials data science roles.
+Currently learning Python, MATLAB by applying it to my own lab data from TEM and SEM work at NC State.
 F-1 visa · Open to OPT · National lab positions welcome
 📧 naashri@ncsu.edu · 📍 Raleigh, NC
 
