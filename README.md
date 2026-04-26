@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 About Me
-I sit in the Goldilocks Zone in the intersection of materials science and computation where most engineers don't go.
+MS student at NC State trying to combine materials science with actual coding. Background in steel manufacturing, now building tools for computational materials work.
 🔬 Background in metallurgy & quality engineering (2 years industry at JSW Steel)
 🐍 Building fluency in Python for materials - NumPy, Pandas, scikit-learn, PyTorch
 ⚛️ Learning atomistic simulations - LAMMPS, DFT, CALPHAD
