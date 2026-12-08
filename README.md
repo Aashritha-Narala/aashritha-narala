@@ -27,13 +27,11 @@ TIER 3 - NEXT
 | SEM/TEM + AI image analysis pipelines
 
 
-🔭 Projects
-Building in public - projects added as I complete them
-ProjectStackStatusStress-strain curve analysisPython · NumPy · Matplotlib
-🔨 In progressPhase diagram plotting (binary system)Python · SciPy
-🔨 In progressML classifier on microstructure imagesscikit-learn · OpenCV📅 Planned
-Predict hardness from composition datasetpandas · scikit-learn📅 PlannedMD simulation of iron — LAMMPSLAMMPS · 
-Python📅 Planned
+## 🔭 Projects
+
+- [XRD Peak Analyzer](https://github.com/Aashritha-Narala/xrd-peak-analyzer): A Python tool that detects diffraction peaks, calculates d-spacings, fits peak widths, and exports results to CSV.
+- [Matbench Explorer](https://github.com/Aashritha-Narala/matbench-explorer): An interactive browser for materials machine-learning benchmarks, including dataset sizes, input types, and prediction tasks.
+- [Magnet Coercivity Modeling Demo](https://github.com/Aashritha-Narala/materials-informatics-magnetic-coercivity): Compares two models against a mean baseline using synthetic data, with related samples kept together during evaluation.
 
 🎓 Education
 MS Materials Science & Engineering
@@ -50,7 +48,7 @@ Now applying that manufacturing context to computational and data-driven materia
 Background in dislocation theory, failure analysis, microstructure evaluation
 
 📫 Let's Connect
-I'm actively looking for summer 2026 internships in computational materials, semiconductor process engineering, or materials data science roles.
+I’m an M.S. Materials Science and Engineering student at NC State, graduating in May 2027. I bring two years of manufacturing quality engineering at JSW Steel and am seeking full-time roles in computational materials, materials R&D, or semiconductor process engineering.
 Currently learning Python, MATLAB by applying it to my own lab data from TEM and SEM work at NC State.
 F-1 visa · Open to OPT · National lab positions welcome
 📧 naashri@ncsu.edu · 📍 Raleigh, NC
